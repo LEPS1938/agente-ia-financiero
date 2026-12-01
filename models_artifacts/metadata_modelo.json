@@ -1,0 +1,28 @@
+{
+  "activo": "BTCUSDT",
+  "modelo": "LinearRegression",
+  "ventanas_rezago": 20,
+  "features": [
+    "Lag_1",
+    "Lag_2",
+    "Lag_3",
+    "Lag_4",
+    "Lag_5",
+    "Lag_6",
+    "Lag_7",
+    "Lag_8",
+    "Lag_9",
+    "Lag_10",
+    "Lag_11",
+    "Lag_12",
+    "Lag_13",
+    "Lag_14",
+    "Lag_15",
+    "Lag_16",
+    "Lag_17",
+    "Lag_18",
+    "Lag_19",
+    "Lag_20"
+  ],
+  "target": "Objetivo_yt (rendimiento siguiente periodo)"
+}
