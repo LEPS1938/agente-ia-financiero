@@ -129,3 +129,6 @@ Verifica el build de producción del frontend (compilación y chequeo estricto d
 ```bash
 cd frontend && npm run build
 ```
+
+![Terminal Cuantitativa IA](ssbotia.png)
+![Arquitectura Gráfica de la Red Neuronal y Pipeline de Decisión](ssmodelo.png)
